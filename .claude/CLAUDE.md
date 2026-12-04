@@ -22,7 +22,3 @@ use colons, commas, periods, or parentheses.
 ## Shell Tools
 
 When using bash, use `rg` instead of `grep` and `fd` instead of `find`.
-
-Don't `cd` into another repo before running git or gh. Use `git -C <dir>` and
-`gh -R <owner/repo>` instead (pass the branch explicitly to `gh pr view`).
-Chaining `cd` with git trips a safety prompt that the allowlist can't bypass.
