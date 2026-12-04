@@ -8,12 +8,12 @@ a change belong in the PR body, not the source. Applies to migrations and tests 
 
 ## Writing
 
-No em dashes in prose (docs, Notion, Slack, PR bodies). They read as AI-generated;
-use colons, commas, periods, or parentheses.
+No em dashes in prose (docs, Notion, Slack, PR bodies). They read as AI-generated.
+Use colons, commas, periods, or parentheses.
 
 ## Git
 
-- When I ask you to commit, push the branch too; don't stop and ask. A commit
+- When I ask you to commit, push the branch too. Don't stop and ask. A commit
   instruction covers the push. I work on PR branches, so an unpushed commit
   hasn't reached the thing I'm actually looking at. Report the pushed ref range.
 - This is about the push, not about whether to commit: still only commit when
