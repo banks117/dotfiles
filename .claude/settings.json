@@ -103,5 +103,9 @@
     "commit": "",
     "pr": ""
   },
-  "theme": "auto"
+  "theme": "auto",
+  "voice": {
+    "enabled": true,
+    "mode": "hold"
+  }
 }
