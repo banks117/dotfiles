@@ -34,3 +34,9 @@
   path = ~/.gitconfig.emeraldbanks
 [includeIf "hasconfig:remote.*.url:https://github.com/emeraldbanks/**"]
   path = ~/.gitconfig.emeraldbanks
+[credential "https://github.com"]
+	helper =
+	helper = !gh auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !gh auth git-credential

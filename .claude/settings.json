@@ -96,12 +96,15 @@
   "skipDangerousModePermissionPrompt": true,
   "skipWorkflowUsageWarning": true,
   "editorMode": "vim",
-  "voiceEnabled": true,
   "agentPushNotifEnabled": true,
   "model": "opus",
   "attribution": {
     "commit": "",
     "pr": ""
   },
-  "theme": "auto"
+  "theme": "auto",
+  "voice": {
+    "enabled": true,
+    "mode": "hold"
+  }
 }

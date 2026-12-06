@@ -21,5 +21,14 @@ wezterm-icon/
 # machine-local mise tool versions (differ per machine)
 .config/mise/config.toml
 
-# credentials
+# credentials and account config
 .config/stripe/
+.config/.wrangler/
+.config/bk.yaml
+.config/circleci/
+
+# machine-local
+.config/homebrew/
+.config/swiftpm/
+.config/herdr/*
+!.config/herdr/config.toml
